@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft outer transparent red-water halo -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:angle="315"
+                android:centerColor="#38FB7185"
+                android:endColor="#28E11D48"
+                android:startColor="#48FFE4E6"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Crystal transparent water body with subtle ruby-red tint -->
+    <item
+        android:bottom="2.5dp"
+        android:left="2.5dp"
+        android:right="2.5dp"
+        android:top="2.5dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="225"
+                android:centerColor="#3EF43F5E"
+                android:endColor="#55881337"
+                android:startColor="#66FFE4E6"
+                android:type="linear" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#CCFECDD3" />
+        </shape>
+    </item>
+    <!-- Inner clear water refraction glow -->
+    <item
+        android:bottom="6dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:top="6dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerX="0.32"
+                android:centerY="0.24"
+                android:endColor="#129F1239"
+                android:gradientRadius="68%"
+                android:startColor="#78FFFFFF"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Glossy top-left water droplet reflection -->
+    <item
+        android:bottom="34dp"
+        android:left="11dp"
+        android:right="24dp"
+        android:top="9dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:endColor="#10FFFFFF"
+                android:startColor="#B0FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

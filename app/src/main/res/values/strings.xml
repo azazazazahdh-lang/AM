@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">Anthony Mods</string>
+    <string name="brand_title">Anthony Mods</string>
+    <string name="brand_subtitle">Burbuja flotante sobre otras aplicaciones</string>
+    <string name="base_domain">corebypass.xyz</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_bubble">Burbuja</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Main Overlay / Inject Screen -->
+    <string name="perm_title">Inyectar a Free Fire</string>
+    <string name="perm_badge">MOSTRAR SOBRE OTRAS APPS</string>
+    <string name="perm_badge_ready">LISTO PARA INYECTAR</string>
+    <string name="perm_description">Elige Free Fire o Free Fire MAX. Al tocar el botón se abrirá el juego elegido con la burbuja flotante de Anthony Mods activa, manteniendo todo el sitio web completo.</string>
+    <string name="perm_benefit_multitask_title">Solo en la burbuja flotante</string>
+    <string name="perm_benefit_multitask_desc">La página web se abre únicamente cuando tocas la burbuja sobre el juego.</string>
+    <string name="perm_benefit_island_title">Panel limpio y transparente</string>
+    <string name="perm_benefit_island_desc">Toca la burbuja para desplegar y usa el botón pequeño de minimizar (−) para ocultarla o moverla.</string>
+    <string name="perm_benefit_transparent_title">Permiso transparente</string>
+    <string name="perm_benefit_transparent_desc">Tú activas «Mostrar sobre otras aplicaciones» en Ajustes y puedes ocultar o cerrar la burbuja cuando quieras.</string>
+    <string name="perm_action_open_settings">Mostrar sobre otras aplicaciones</string>
+    <string name="perm_action_inject">Inyectar a Free Fire</string>
+    <string name="perm_action_inject_max">Inyectar a Free Fire MAX</string>
+    <string name="perm_action_granted">Permiso concedido</string>
+    <string name="perm_status_required">Permiso pendiente</string>
+    <string name="perm_notif_title">Notificación de control</string>
+    <string name="perm_notif_desc">Permite mostrar los botones rápidos (Mostrar, Ocultar y Cerrar) mientras la burbuja está activa.</string>
+    <string name="perm_notif_action">Permitir notificaciones</string>
+
+    <!-- Free Fire Edition Selector -->
+    <string name="ff_selector_title">Elige qué versión abrir</string>
+    <string name="ff_edition_normal">Free Fire</string>
+    <string name="ff_edition_max">Free Fire MAX</string>
+    <string name="ff_status_installed">Instalado</string>
+    <string name="ff_status_not_installed">No instalado</string>
+    <string name="ff_fallback_hint">Si la elegida no está instalada, se abrirá automáticamente la que tengas disponible.</string>
+    <string name="ff_not_installed_msg">Burbuja activa. No se encontró Free Fire ni Free Fire MAX instalado en el dispositivo.</string>
+    <string name="ff_launched_fallback_normal">Free Fire MAX no estaba instalado; se abrió Free Fire.</string>
+    <string name="ff_launched_fallback_max">Free Fire no estaba instalado; se abrió Free Fire MAX.</string>
+
+    <!-- Web Controls & States -->
+    <string name="web_loading">Cargando…</string>
+    <string name="web_error_title">No se pudo cargar la página</string>
+    <string name="web_error_no_internet">Revisa tu conexión a Internet y vuelve a intentarlo.</string>
+    <string name="web_error_ssl">Se detectó un problema de seguridad en el certificado SSL.</string>
+    <string name="web_action_retry">Reintentar</string>
+    <string name="web_action_open_external">Abrir en navegador</string>
+    <string name="web_external_error">No hay una aplicación disponible para abrir este enlace.</string>
+
+    <!-- Floating Bubble Controls -->
+    <string name="bubble_state_stopped">Detenida</string>
+    <string name="bubble_state_collapsed">Flotando</string>
+    <string name="bubble_state_expanded">Panel abierto</string>
+    <string name="bubble_state_hidden">Oculta</string>
+    <string name="bubble_action_start">Inyectar en la aplicación</string>
+    <string name="bubble_action_stop">Cerrar burbuja</string>
+    <string name="bubble_action_expand">Desplegar</string>
+    <string name="bubble_action_minimize">Minimizar</string>
+    <string name="bubble_action_hide">Ocultar</string>
+    <string name="bubble_action_show">Mostrar</string>
+    <string name="bubble_action_close">Cerrar</string>
+
+    <!-- Bubble Hub & Customization -->
+    <string name="hub_section_control">Control flotante</string>
+    <string name="hub_section_appearance">Apariencia de burbuja</string>
+    <string name="hub_section_behavior">Comportamiento</string>
+    <string name="hub_size_label">Tamaño del botón</string>
+    <string name="hub_size_compact">Compacto</string>
+    <string name="hub_size_normal">Normal</string>
+    <string name="hub_size_large">Grande</string>
+    <string name="hub_opacity_label">Opacidad</string>
+    <string name="hub_panel_height_label">Altura del panel</string>
+    <string name="hub_auto_snap_title">Imán a los bordes</string>
+    <string name="hub_auto_snap_desc">Al soltar la burbuja, se alinea suavemente al borde lateral más cercano.</string>
+    <string name="hub_haptics_title">Respuesta háptica</string>
+    <string name="hub_haptics_desc">Vibración sutil al expandir, contraer o fijar la burbuja.</string>
+    <string name="hub_desktop_mode_title">Vista escritorio</string>
+    <string name="hub_desktop_mode_desc">Solicita la versión de escritorio si algún módulo web lo requiere.</string>
+    <string name="hub_preview_label">Vista previa interactiva</string>
+    <string name="hub_preview_hint">Toca la esfera para probar la animación de expansión.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_section_permissions">Permisos del sistema</string>
+    <string name="settings_section_session">Sesión web</string>
+    <string name="settings_section_diagnostics">Estado del servicio</string>
+    <string name="settings_perm_overlay_title">Mostrar sobre otras apps</string>
+    <string name="settings_perm_notif_title">Notificaciones del servicio</string>
+    <string name="settings_perm_internet_title">Acceso a Internet</string>
+    <string name="settings_status_active">Activo</string>
+    <string name="settings_status_inactive">Pendiente</string>
+    <string name="settings_clear_cache_title">Limpiar caché y cookies</string>
+    <string name="settings_clear_cache_desc">Cierra sesiones guardadas y reinicia los datos locales del navegador flotante.</string>
+    <string name="settings_clear_cache_confirm_title">¿Limpiar datos web?</string>
+    <string name="settings_clear_cache_confirm_body">Se borrarán la caché, las cookies y los datos locales guardados dentro de la burbuja.</string>
+    <string name="settings_clear_cache_done">Datos del navegador limpiados.</string>
+    <string name="settings_cancel">Cancelar</string>
+    <string name="settings_confirm">Limpiar</string>
+    <string name="settings_diag_url">Sitio en burbuja</string>
+    <string name="settings_diag_state">Estado burbuja</string>
+    <string name="settings_diag_position">Posición</string>
+    <string name="settings_diag_android">Versión Android</string>
+    <string name="settings_diag_webview">Motor navegador</string>
+    <string name="edge_left">Izquierda</string>
+    <string name="edge_right">Derecha</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Burbuja flotante Anthony Mods</string>
+    <string name="notif_channel_desc">Mantiene activa la burbuja flotante con controles rápidos.</string>
+    <string name="notif_title_active">Anthony Mods activo</string>
+    <string name="notif_text_visible">Burbuja flotando sobre otras aplicaciones.</string>
+    <string name="notif_text_expanded">Panel flotante abierto.</string>
+    <string name="notif_text_hidden">Burbuja oculta. Toca «Mostrar» para recuperarla.</string>
+    <string name="notif_action_show">Mostrar</string>
+    <string name="notif_action_hide">Ocultar</string>
+    <string name="notif_action_close">Cerrar</string>
+    <string name="notif_action_open_app">Abrir app</string>
+
+    <!-- Site Channels -->
+    <string name="channels_section_title">Canales del sitio</string>
+    <string name="channels_telegram_title">Telegram</string>
+    <string name="channels_resellers_title">Red de vendedores</string>
+    <string name="channels_support_title">Soporte</string>
+    <string name="channels_not_detected">Sin enlace aún · toca para configurar o abre la burbuja</string>
+    <string name="channels_edit_title">Configurar enlace</string>
+    <string name="channels_edit_hint">Pega el enlace real (https://…, t.me/… o zalo.me/…)</string>
+    <string name="channels_edit_invalid">Ingresa un enlace válido (https://, t.me o zalo.me).</string>
+    <string name="channels_save">Guardar</string>
+    <string name="channels_saved">Enlace guardado.</string>
+
+    <!-- Custom Panel Website URL -->
+    <string name="site_url_section_title">Sitio web del panel</string>
+    <string name="site_url_desc">Escribe la página que quieres abrir al inyectar la burbuja flotante. Puedes cambiarla cuando quieras.</string>
+    <string name="site_url_hint">https://corebypass.xyz/</string>
+    <string name="site_url_save">Guardar</string>
+    <string name="site_url_reset">Predeterminado</string>
+    <string name="site_url_invalid">Ingresa una URL HTTPS válida (ej. https://ejemplo.com).</string>
+    <string name="site_url_saved">Sitio web guardado. Se abrirá en el panel.</string>
+    <string name="site_url_reset_done">Se restauró corebypass.xyz como sitio web.</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_corex_emblem">Logo de Anthony Mods</string>
+    <string name="cd_hero_art">Fondo futurista oscuro con brillo rubí</string>
+    <string name="cd_bubble_icon">Botón flotante Anthony Mods</string>
+    <string name="cd_status_indicator">Indicador de estado</string>
+</resources>

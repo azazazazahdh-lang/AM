@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#0A0609</color>
+    <color name="obsidian_surface">#1D0F16</color>
+    <color name="cyan_accent">#F43F5E</color>
+    <color name="indigo_accent">#E11D48</color>
+    <color name="emerald_accent">#34D399</color>
+    <color name="coral_error">#FB7185</color>
+    <color name="ic_launcher_bg">#090003</color>
+</resources>
